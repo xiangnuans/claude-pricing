@@ -1,0 +1,48 @@
+{
+  "name": "claude-pricing",
+  "version": "0.1.0",
+  "description": "Calculate and track Claude API costs from token usage. Bundled pricing table + custom override. Zero dependencies.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "claude",
+    "anthropic",
+    "pricing",
+    "cost",
+    "tokens",
+    "usage",
+    "budget",
+    "llm",
+    "ai"
+  ],
+  "author": "xiangnuans",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiangnuans/claude-pricing.git"
+  },
+  "homepage": "https://github.com/xiangnuans/claude-pricing",
+  "bugs": "https://github.com/xiangnuans/claude-pricing/issues",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
