@@ -1,6 +1,6 @@
 {
   "name": "claude-pricing",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Calculate and track Claude API costs from token usage. Bundled pricing table + custom override. Zero dependencies.",
   "type": "module",
   "main": "./dist/index.js",
@@ -20,14 +20,19 @@
   },
   "keywords": [
     "claude",
+    "claude-api",
     "anthropic",
+    "anthropic-sdk",
     "pricing",
     "cost",
+    "cost-tracking",
     "tokens",
+    "token-usage",
     "usage",
     "budget",
     "llm",
-    "ai"
+    "ai",
+    "typescript"
   ],
   "author": "xiangnuans",
   "license": "MIT",
